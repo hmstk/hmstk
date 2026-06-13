@@ -24,4 +24,4 @@ Information Security Analyst building toward Security Engineering, focused on CI
 
 ## Where to find me
 
-[Blog](https://hamsteri.co) - [X](https://x.com/sechamsterico) - [Bluesky](https://bsky.app/profile/hamsterico.bsky.social) - [LinkedIn] (https://www.linkedin.com/in/ddestrada/)
+[Blog](https://hamsteri.co)|[X](https://x.com/sechamsterico)|[Bluesky](https://bsky.app/profile/hamsterico.bsky.social)|[LinkedIn](https://www.linkedin.com/in/ddestrada/)
